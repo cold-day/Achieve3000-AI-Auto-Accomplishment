@@ -51,7 +51,7 @@
 
 ### 第二步：导入 `v27.1.04 LTS` 脚本并停用旧版本
 #### 自动导入
-见Greasy Fork 页面 [https://greasyfork.org/zh-CN/scripts/613611-achieve3000-ai-auto-accomplishment](在GreasyFork上的页面)
+见Greasy Fork 页面 [在GreasyFork上的页面](https://greasyfork.org/zh-CN/scripts/613611-achieve3000-ai-auto-accomplishment)
 #### 手动导入
 1. 点击浏览器右上角的 Tampermonkey 图标 -> 选择 **「管理面板」**。
 2. 点击管理面板左上角的 `+ 新建脚本`（或「实用工具」导入），将 `Achieve3000-AI-Auto-Accomplishment_v27.1.04.user.js` 文件内容完整导入并按 `Ctrl + S` 保存（若已开启「允许访问文件网址」，也可直接将 `.user.js` 文件拖入 Chrome 标签栏点击安装）。
