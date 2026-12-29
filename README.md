@@ -5,7 +5,7 @@
 - **作者**：`Gemini; ColdDayNET`
 - **门户主页**：[https://www.coldday.net](https://www.coldday.net)（可通过悬浮面板顶栏右侧「门户首页」按钮一键直达）
 - **当前最新主文件**：`Achieve3000-AI-Auto-Accomplishment_v27.1.04.user.js`
-- **历史归档版本**：`Achieve3000-AI-Auto-Accomplishment_v27.1.03.user.js`、`Achieve3000-AI-Auto-Accomplishment_v27.1.02.user.js`、`Achieve3000-AI-Auto-Accomplishment_v27.1.01.user.js`、`Achieve3000-AI-Auto-Accomplishment_v27.1.00.user.js`、`Achieve3000-AI-Auto-Accomplishment_v2.4.0.user.js`、`Achieve3000-AI-Auto-Accomplishment_v2.3.0.user.js`、`Achieve3000-AI-Auto-Accomplishment_v2.2.0.user.js`、`achieve3000_ai_solver_v2.1.1.user.js`、`achieve3000_ai_solver_v2.1.0.user.js`、`achieve3000_ai_solver.user_alpha.js`
+- **当前维护阶段**：LTS 长期支持维护期（功能已冻结，专注缺陷修复与长期运行稳定性提升）
 
 `Achieve3000-AI-Auto-Accomplishment` 是一款基于 Tampermonkey（篡改猴）扩展与 OpenAI 兼容大模型接口（默认预置 DeepSeek）构建的 Achieve3000 Literacy 前端交互研究与自动化辅助脚本。`27.1.xx` LTS 系列采用 **Apple 浅色极简设计语言** 与 **100% 简体中文界面**，覆盖 `READY`（含开放式预测/视频导读简答、提交后 `#infoDialogContainerMain` / `#infoDialogBtn` 确认框自动点击与 `#feedbackActivityFormBtn` `Next` 双步衔接）、`READ`（含 `Dig Deeper` 多页拓展阅读）、`RESPOND`、`REFLECT`、`WRITE`（及可选 `STRETCH`）全流程解析、首答与二答双正确率区间精准控分、纯 `Results Table` 官方成绩表核对达标统计、蓝思值（Lexile）写作水平自适应分级、全流程巡检停滞超时看门狗以及 `/my_lessons` 跨文章连续工作队列。
 

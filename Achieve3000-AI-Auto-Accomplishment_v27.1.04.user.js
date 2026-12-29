@@ -4,6 +4,7 @@
 // @version      27.1.04
 // @description  Achieve3000-AI-Auto-Accomplishment v27.1.04 LTS：重构 Results Table 官方成绩表核对统计体系（仅统计总作答篇数、首答未达标篇数、二次未达标篇数并移除冗余均值统计）、精确适配 #infoDialogContainerMain / #infoDialogBtn 与 #feedbackActivityFormBtn 双步流转及全流程超时看门狗
 // @author       Gemini; ColdDayNET
+// @license      GPL-3.0
 // @match        https://portal.achieve3000.net/*
 // @grant        GM_xmlhttpRequest
 // @grant        GM_setValue
