@@ -3,7 +3,6 @@
 - **项目名称**：`Achieve3000-AI-Auto-Accomplishment`
 - **当前正式版本**：`v27.1.04`（LTS 长期支持版，遵循 `27.1.xx` 版本序列）
 - **作者**：`Gemini; ColdDayNET`
-- **门户主页**：[https://www.coldday.net](https://www.coldday.net)（可通过悬浮面板顶栏右侧「门户首页」按钮一键直达）
 - **当前最新主文件**：`Achieve3000-AI-Auto-Accomplishment_v27.1.04.user.js`
 - **当前维护阶段**：LTS 长期支持维护期（功能已冻结，专注缺陷修复与长期运行稳定性提升）
 
@@ -51,7 +50,9 @@
 ---
 
 ### 第二步：导入 `v27.1.04 LTS` 脚本并停用旧版本
-
+#### 自动导入
+见Greasy Fork 页面 [https://greasyfork.org/zh-CN/scripts/613611-achieve3000-ai-auto-accomplishment](在GreasyFork上的页面)
+#### 手动导入
 1. 点击浏览器右上角的 Tampermonkey 图标 -> 选择 **「管理面板」**。
 2. 点击管理面板左上角的 `+ 新建脚本`（或「实用工具」导入），将 `Achieve3000-AI-Auto-Accomplishment_v27.1.04.user.js` 文件内容完整导入并按 `Ctrl + S` 保存（若已开启「允许访问文件网址」，也可直接将 `.user.js` 文件拖入 Chrome 标签栏点击安装）。
 3. **停用旧版本脚本（防止双面板冲突）**：如下图所示，在「已安装脚本」列表中，**仅保留最新 `27.1.04` 一个版本处于开启状态**，将其余旧版本的开关全部关闭。
@@ -62,7 +63,7 @@
 
 ### 第三步：认识主界面与配置大模型 API 密钥
 
-1. 登录 `https://portal.achieve3000.net/`，打开课程列表或任意课程页面，右下角将自动挂载极简浅色 Apple 风格的 **`v27.1.04 LTS`** 悬浮面板（按住顶栏空白区域可自由拖拽移动位置，点击顶栏 **「门户首页」** 按钮可随时新标签页访问 [https://www.coldday.net](https://www.coldday.net)）。
+1. 登录 `https://portal.achieve3000.net/`，打开课程列表或任意课程页面，右下角将自动挂载极简浅色 Apple 风格的 **`v27.1.04 LTS`** 悬浮面板（按住顶栏空白区域可自由拖拽移动位置。
 
 ![Achieve3000 页面挂载 LTS 浅色主面板效果](./images/03_main_panel_v27_1_01.png)
 
